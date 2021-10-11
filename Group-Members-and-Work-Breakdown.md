@@ -25,15 +25,15 @@
 
 ### Day 3 - Oct 13
 
-Start search function by string and upvote/downvote - Tony
-Add Search functions to map - Jim
-Add a search bar component that will work alongside backend and frontend - John / Yu-Huan
+* Start search function by string and upvote/downvote - Tony
+* Add Search functions to map - Jim
+* Add a search bar component that will work alongside backend and frontend - John / Yu-Huan
 
 ### Day 4 - Oct 14
 
-Bug fixes - Jim and Tony
-CSS styling and graphic design - John and Yu-Huan
+* Bug fixes - Jim and Tony
+* CSS styling and graphic design - John and Yu-Huan
 
 ### Day 5 - Oct 15
 
-Seed and getting ready for presentation
+* Seed and getting ready for presentation
