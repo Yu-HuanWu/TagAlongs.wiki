@@ -1,6 +1,6 @@
 # Welcome to the TagAlongs wiki!
 
-[Background and Overview](#)
+[Background and Overview](https://github.com/Yu-HuanWu/TagAlongs/wiki/Background-and-Overview)
 
 [Functionality and MVP](#)
 
